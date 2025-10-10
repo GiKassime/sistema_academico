@@ -1,18 +1,18 @@
 <?php
 //Inclusão do HTML do header
+include_once(__DIR__ . "/view/login/validar.php");
 include_once(__DIR__ . "/view/include/header.php");
-require_once(__DIR__ . "/util/config.php");
 
-session_start();
-$nome = $_SESSION["SESSAO_USUARIO_NOME"];
-echo $nome;
+require_once(__DIR__ . "/util/config.php");
+include_once(__DIR__ . "/view/include/menu.php");
+
 ?>
 
 <div class="row mt-3 justify-content-center">
 	<div class="col-3">
 		<div class="card text-center">
 			<img class="card-image-top mx-auto"
-					src="./img/card_alunos.png" 
+					src="<?= URL_BASE?>/img/card_alunos.png" 
 					style="max-width: 200px; height: auto;" />
 	
 			<div class="card-body">
@@ -20,7 +20,7 @@ echo $nome;
 			</div>
 			<ul class="list-group list-group-flush">
 				<li class="list-group-item">
-					<a href="./view/alunos/listar.php" 
+					<a href="<?= URL_BASE?>/view/alunos/listar.php" 
 						class="card-link">
 						Listagem de Alunos</a>
 				</li>
@@ -31,7 +31,7 @@ echo $nome;
 	<div class="col-3">
 		<div class="card text-center">
 			<img class="card-image-top mx-auto"
-					src="./img/card_turmas.png" 
+					src="<?= URL_BASE?>/img/card_turmas.png" 
 					style="max-width: 200px; height: auto;" />
 	
 			<div class="card-body">
@@ -39,7 +39,7 @@ echo $nome;
 			</div>
 			<ul class="list-group list-group-flush">
 				<li class="list-group-item">
-					<a href="./view/" 
+					<a href="<?= URL_BASE?>/view/" 
 						class="card-link">
 						Listagem de Turmas</a>
 				</li>

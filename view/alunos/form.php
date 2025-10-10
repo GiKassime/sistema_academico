@@ -1,6 +1,7 @@
 <?php
 
 require_once(__DIR__ . "/../../controller/CursoController.php");
+    include_once(__DIR__ . "/../login/validar.php");
 
 $cursoCont = new CursoController();
 $cursos = $cursoCont->listar();

@@ -1,6 +1,7 @@
 <?php
 
 require_once(__DIR__ . "/../../controller/AlunoController.php");
+    include_once(__DIR__ . "/../login/validar.php");
 
 //1- Receber o ID do aluno (GET)
 $id = 0;
