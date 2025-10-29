@@ -25,7 +25,9 @@ $nome = $loginCont->getNomeUsuarioLogado();
             <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle" href="#"
                     id="navDropDown" data-bs-toggle="dropdown"><?= $nome ?></a>
+                    
                 <div class="dropdown-menu">
+                    <a class="dropdown-item" href="<?= URL_BASE ?>/view/perfil/perfil.php">Perfil</a>
                     <a class="dropdown-item" href="<?= URL_BASE ?>/view/login/sair.php">Sair</a>
                 </div>
             </li>

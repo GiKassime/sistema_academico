@@ -42,6 +42,10 @@ class LoginController
      public function usuarioEstaLogado(){
         return $this->loginService->usuarioEstaLogado();
     }
+     public function getUsuarioLogado(){
+        return $this->loginService->getUsuarioLogado();
+    }
+
 
 
 }

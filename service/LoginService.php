@@ -1,9 +1,16 @@
 <?php
 require_once(__DIR__ . "/../model/Usuario.php");
+require_once(__DIR__ . "/../dao/UsuarioDAO.php");
 require_once(__DIR__ . "/../util/config.php");
 
 class LoginService {
-  
+    private UsuarioDAO $usuarioDAO;
+    
+    public function __construct()
+    {
+        $this->usuarioDAO = new UsuarioDAO();
+    }
+    
     public function validarLogin(?string $login,?string $senha ) {
         $erros = array();
         if (!$login) {
@@ -39,6 +46,11 @@ class LoginService {
             return true;
         }
         return false;
+    }
+    public function getUsuarioLogado(): ?Usuario {
+        if($this->usuarioEstaLogado())
+            return $this->usuarioDAO->findById($_SESSION["SESSAO_USUARIO_ID"]); // retornar o objeto do usuário
+        return null;
     }
     private function iniciarSessao(){
         if(session_status() != PHP_SESSION_ACTIVE){
