@@ -27,6 +27,8 @@ if (isset($_FILES["foto"])) {
     $erros = $perfilCont->atualizar($foto, $usuario);
     if ($erros) {
         $msgErro = implode("<br>", $erros);
+    }else{
+        header("Location:".URL_BASE."/view/perfil/perfil.php?msg=1");
     }
 }
 

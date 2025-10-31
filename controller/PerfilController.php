@@ -36,7 +36,7 @@ class PerfilController
                     if ($fotoAnterior) {
                         $this->arquivoService->removerArquivo($fotoAnterior);
                     }
-                    header("Location: perfil.php?msg=1");
+                    
                 }
             } else {
                 array_push($erros, "Erro ao salvar o arquivo");
