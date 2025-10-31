@@ -68,7 +68,7 @@ include_once(__DIR__ . "/../include/menu.php");
 <div class="row mt-5">
 
     <div class="col-6">
-        <form action="" enctype="multipart/form-data" method="POST">
+        <form action="perfil.php" enctype="multipart/form-data" method="POST">
             <div class="mb-3">
                 <label for="foto" class="form-label"> Foto de perfil: </label>
                 <input id="foto" type="file" name="foto" id="" class="form-control" accept="image/*">
